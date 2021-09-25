@@ -6,6 +6,6 @@
 ## Indice
 1. Acerca del proyecto
 2. Entregas y Roadmap
-   * Prueba de concepto
+   * [Prueba de Concepto](https://github.com/FranSpinelli/SoloTravel-documentation/wiki/Prueba-de-Concepto)
 
 ---
