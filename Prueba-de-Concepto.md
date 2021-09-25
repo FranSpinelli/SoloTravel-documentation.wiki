@@ -8,8 +8,7 @@ El servidor de Spring Bootestá configurado para persistir información a travé
 
 # Casos de Uso
 
-1. Ver todos los viajes cargados dentro de la plataforma y poder realizar búsquedas básicas por el nombre del viaje.
-2. Marcar, desmarcar como favorito un viaje y poder listar los favoritos del usuario.
+![](https://github.com/FranSpinelli/SoloTravel-documentation/blob/main/imagenes/diagrama-casos-de-uso.png)
 
 ## `Caso de Uso - 1`
 > Como usuario quiero ver todos los viajes ofrecidos y poder filtrarlos por nombre
