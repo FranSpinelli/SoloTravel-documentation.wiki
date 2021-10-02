@@ -2,7 +2,7 @@
 
 SoloTravel es un proyecto pensado para que sea ejecutado sobre el navegador web. El cliente de javascipt envía y recibe eventos y respuestas a través de la librería Axios HTTP Library y ésta, a su vez, interactúa con sockets del servidor para recibir o devolver información.
 
-El servidor de Spring Bootestá configurado para persistir información a través de una base de datos de MySQL.
+El servidor de Spring Boot está configurado para persistir información a través de una base de datos de MySQL.
 
 ![](https://github.com/FranSpinelli/SoloTravel-documentation/blob/main/imagenes/diagrama-arquitectura.png)
 
