@@ -7,5 +7,7 @@
 1. Acerca del proyecto
 2. Entregas y Roadmap
    * [Prueba de Concepto](https://github.com/FranSpinelli/SoloTravel-documentation/wiki/Prueba-de-Concepto)
+   * [Entrega 1](https://github.com/FranSpinelli/SoloTravel-documentation/wiki/Entrega-1)
+   * [Entrega 2](https://github.com/FranSpinelli/SoloTravel-documentation/wiki/Entrega-2)
 
 ---
