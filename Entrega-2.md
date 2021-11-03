@@ -38,4 +38,6 @@ Para la entrega 2 del trabajo, se realizó la posibilidad de registrar nuevas ag
 4. Al presionar dicho botón se abrirá una ventana de carga de nuevos viajes.
 5. Luego de haber realizado la carga de un nuevo viaje, se redirigirá al `GuestTravelAgency` al panel de administración y allí podrá ver al nuevo viaje cargado.
 
+# Fixes
+Se realizaron fixes de la entrega anterior relacionados a la seguridad de la app ya que no se estaban haciendo chequeos de ningún tipo y un usuario no logueado podía hacer acciones que no se esperan que un usuario en tal estado pueda hacer. Para realizar eso se empezó a hacer chequeo del token del usuario **Traveler** logrando asi que solamente un **Traveler** ya logeado pueda hacer las acciones correspondientes.
 
