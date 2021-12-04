@@ -5,28 +5,28 @@ Para la entrega 4 nos concentramos en terminar las funcionalidades definidas al 
 ![casos-de-uso-entrega-4](https://github.com/FranSpinelli/SoloTravel-documentation/blob/main/imagenes/casos-de-uso-entrega-4.png)
 
 ## `Caso de uso - 9`
-> Como usuario **Travel Agency** quiero poder cargar una imagen al momento de cargar un nuevo viaje.
+> Como usuario no logeado o **Traveler** quiero poder ver la disponibilidad de un viaje.
 
 ### Actores
-* Cualquier persona en representación de una agencia de viajes (de ahora en mas denominada `GuestTravelAgency`).
+* Cualquier persona no logeada o **traveler** (de ahora en mas denominada `GuestTraveler`).
 
 ### Descripción del escenario
-`GuestTravelAgency`, en la ventana de carga de nuevos viajes, aprieta el boton de carga de imagenes y puede seleccionar una imagen de su ordenador para que esta sea la imagen de portada del nuevo viaje.
+`GuestTraveler`, ya sea que esté en la ventana principal, donde se pueden ver todos los viajes o en el detalle de un viaje específico, se podrá visualizar la cantidad de lugares disponibles que le queda a un viaje.
 
 ## `Caso de uso - 10`
-> Como usuario no logeado o **Traveler** puedo ver el detalle de un viaje
+> Como usuario **Travel Agency** quiero que no se me permita editar o eliminar viajes una vez que tienen al menos una reserva.
 
 ### Actores
-* Cualquier persona que no este logeada o un traveler (de ahora en mas denominada `GuestTraveler`).
+* Cualquier persona en representación de una **Travel Agency** (de ahora en mas denominada `GuestTravelAgency`).
 
 ### Descripción del escenario
-`GuestTravelAgency` En la pagían principal de la app, se puede apretar la opcion "ver detalle" de cualquier viaje para poder ver la informacion completa de dicho viaje.
+`GuestTravelAgency` en el panel de administracion propio, no podrá editar ni eliminar aquellos viajes que tengan realizada al menos una reserva.
 
 ## `Caso de uso - 11`
-> Como usuario logeado puedo desloguearme de la app.
+> Como usuario **Traveler** quiero tener la posibilidad de poder reservar un viaje
 
 ### Actores
-* Cualquier persona que este logeada en la app (de ahora en mas denominada `LoguedUser`).
+* Cualquier persona en representación de un **Traveler** (de ahora en mas denominada `GuestTraveler`).
 
 ### Descripción del escenario
-`LoguedUser` puede desloguearse de la app a traves de la opcion logout ubicada en el header.
+`GuestTraveler` en la ventana de detalle de un viaje, puede reservar un lugar en dicho viaje siempre y cuando este tenga disponibilidad
