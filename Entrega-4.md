@@ -20,7 +20,7 @@ Para la entrega 4 nos concentramos en terminar las funcionalidades definidas al 
 * Cualquier persona en representación de una **Travel Agency** (de ahora en mas denominada `GuestTravelAgency`).
 
 ### Descripción del escenario
-`GuestTravelAgency` en el panel de administracion propio, no podrá editar ni eliminar aquellos viajes que tengan realizada al menos una reserva.
+`GuestTravelAgency` en el panel de administración propio, no podrá editar ni eliminar aquellos viajes que tengan realizada al menos una reserva.
 
 ## `Caso de uso - 11`
 > Como usuario **Traveler** quiero tener la posibilidad de poder reservar un viaje
@@ -32,7 +32,7 @@ Para la entrega 4 nos concentramos en terminar las funcionalidades definidas al 
 `GuestTraveler` en la ventana de detalle de un viaje, puede reservar un lugar en dicho viaje siempre y cuando este tenga disponibilidad
 
 ## `Caso de uso - 12`
-> Como usuario **Traveler** quiero que me llegue automaticamente un mail notificandome que una reserva fue realizada con exito
+> Como usuario **Traveler** quiero que me llegue automaticamente un mail notificándome que una reserva fue realizada con éxito
 
 ### Actores
 * Cualquier persona en representación de un **Traveler** (de ahora en mas denominada `GuestTraveler`).
@@ -49,3 +49,20 @@ Para la entrega 4 nos concentramos en terminar las funcionalidades definidas al 
 ### Descripción del escenario
 `GuestTravelAgency` recibirá dichos mails en la casilla de mail la cual declaró al momento de registrarse en la plataforma
 
+## `Caso de uso - 14`
+> Como usuario **Traveler** quiero que solamente se me muestren los viajes que todavía no comenzaron.
+
+### Actores
+* Cualquier persona en representación de un **Traveler** (de ahora en mas denominada `GuestTraveler`).
+
+### Descripción del escenario
+En la página principal del sitio y en los resultados de las búsquedas, `GuestTraveler` verá solamente los viajes cuya fecha de inicio sea posterior a la fecha del dia de hoy.
+
+## `Caso de uso - 15`
+> Como usuario **Traveler** quiero poder realizar búsquedas de viajes filtrando por la fecha de inicio.
+
+### Actores
+* Cualquier persona en representación de una **Traveler** (de ahora en mas denominada `GuestTraveler`).
+
+### Descripción del escenario
+En la página principal de la app, `GuestTraveler` tendrá la posibilidad de realizar búsquedas filtrando por la fecha de inicio del viaje, si así lo desea.
